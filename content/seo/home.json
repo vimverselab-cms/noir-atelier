@@ -1,0 +1,23 @@
+{
+  "title": "NOIR ATELIER — Objects of quiet luxury",
+  "description": "NOIR ATELIER is a Dhaka atelier for fine jewellery, watches, fragrance and leather. Made in small numbers, delivered nationwide.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": []
+}

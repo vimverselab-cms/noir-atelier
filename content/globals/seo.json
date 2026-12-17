@@ -1,0 +1,10 @@
+{
+  "siteName": "NOIR ATELIER",
+  "titleTemplate": "%s · NOIR ATELIER",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "NOIR ATELIER",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

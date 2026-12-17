@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#4f46e5",
+    "primaryContrast": "#ffffff",
+    "background": "#0B0B0A",
+    "surface": "#12110F",
+    "surfaceAlt": "#eceef6",
+    "text": "#0f172a",
+    "muted": "#8C8477",
+    "border": "#2A2926"
+  },
+  "fonts": {
+    "heading": "'Cormorant Garamond', Georgia, serif",
+    "body": "'Jost', ui-sans-serif, system-ui, sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}
